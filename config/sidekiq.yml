@@ -1,0 +1,19 @@
+:concurrency: 5
+:max_retries: 5
+:queues:
+  - mailers
+  - default
+  - backups
+  - events
+  - newsletter
+  - exports
+  - user_report
+  - block_user
+  - scheduled
+  - translations
+  - metrics
+  - vote_reminder
+  - reminders
+  - active_storage_analysis
+  - active_storage_purge
+  - initiatives
