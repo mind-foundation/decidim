@@ -1,0 +1,248 @@
+---
+en:
+  activemodel:
+    attributes:
+      osp_authorization_handler:
+        birthday: Birthday
+        document_number: Unique number
+        postal_code: Postal code
+      participatory_process:
+        private_space: Private space
+  decidim:
+    accessibility:
+      skip_button: Skip button
+    admin:
+      participatory_space_private_users:
+        create:
+          error: Error
+          success: Success
+      reminders:
+        create:
+          error: There was a problem creating reminders.
+          success:
+            one: "%{count} user will be reminded."
+            other: "%{count} users will be reminded."
+        new:
+          submit: Send
+    amendments:
+      emendation:
+        announcement:
+          evaluating: |-
+            This amendment for %{amendable_type} %{proposal_link}
+            is in evaluation state.
+    anonymous_user: Anonymous user
+    authorization_handlers:
+      osp_authorization_handler:
+        explanation: Verify your identity by entering a unique number
+        fields:
+          birthday: Birthday
+          document_number: Unique number
+          postal_code: Postal code
+        name: Identity Verification Form
+      osp_authorization_workflow:
+        name: Authorization procedure
+    budgets:
+      actions:
+        confirm_destroy: Are you sure you want to delete this project?
+        destroy: Delete
+        edit: Edit
+        edit_projects: Manage projects
+        new: New %{name}
+        preview: Preview
+        title: Actions
+      admin:
+        budgets:
+          index:
+            finished_orders: Finished votes
+            pending_orders: Pending votes
+            title: Budgets
+            users_with_finished_orders: Users with finished votes
+            users_with_pending_orders: Users with pending votes
+        models:
+          budget:
+            name: Budget
+        reminders:
+          orders:
+            description: Users will receive an email with links to the budgets where they have pending order.
+            title:
+              one: You are about to send an email reminder to %{count} user
+              other: You are about to send an email reminder to %{count} users
+      models:
+        budget:
+          fields:
+            name: Name
+            projects_count: Projects count
+            total_budget: Total budget
+      projects:
+        count:
+          projects_count:
+            one: 1 project
+            other: "%{count} projects"
+      vote_reminder_mailer:
+        vote_reminder:
+          email_budgets: 'Areas where you have an unfinished vote:'
+          email_intro: You have started the participatory budgeting vote, but have not completed it.
+          email_link: Go to continue voting
+          email_outro: Please remember to complete the vote. To vote, you must first select the proposal or proposals you want to vote on and then confirm your vote with the "Vote" button.
+          email_subject:
+            one: You have an unfinished vote in the participatory budgeting vote
+            other: You have unfinished votes in the participatory budgeting vote
+    events:
+      budgets:
+        pending_order:
+          email_intro: The vote on budget "%{resource_title}" is not confirmed yet in "%{participatory_space_title}".
+          email_outro: You have received this notification because you are participating in "%{participatory_space_title}"
+          email_subject: Your vote is still pending in %{participatory_space_title}
+          notification_title: The vote on budget <a href="%{resource_path}">%{resource_title}</a> is still waiting for your confirmation in %{participatory_space_title}
+      users:
+        user_officialized:
+          email_intro: Participant %{name} (%{nickname}) has been officialized.
+          email_outro: You have received this notification because you are an administrator of the organization.
+          email_subject: "%{name} has been officialized"
+          notification_title: Participant %{name} (%{nickname}) has been officialized.
+      verifications:
+        verify_with_managed_user:
+          email_intro: The participant <a href="%{resource_path}">%{resource_title}</a> has tried to verify themself with the data of the managed participant <a href="%{managed_user_path}">%{managed_user_name}</a>.
+          email_outro: Check the <a href="%{conflicts_path}">Verifications's conflicts list</a> and contact the participant to verify their details and solve the issue.
+          email_subject: Failed verification attempt against a managed participant
+          notification_title: The participant <a href="%{resource_path}">%{resource_title}</a> has tried to verify themself with the data of the managed participant <a href="%{managed_user_path}">%{managed_user_name}</a>.
+    meetings:
+      directory:
+        meetings:
+          index:
+            all: All
+      meeting:
+        not_allowed: You are not allowed to view this meeting
+      meetings:
+        create:
+          invalid: There was a problem creating this meeting.
+          success: You have created the meeting successfully.
+        update:
+          invalid: There was a problem updating the meeting.
+          success: You have updated the meeting successfully.
+    omniauth:
+      france_connect:
+        external:
+          link: https://franceconnect.gouv.fr/
+          text: What is FranceConnect ?
+    proposals:
+      collaborative_drafts:
+        collaborative_draft:
+          publish:
+            error: There was a problem publishing the collaborative draft.
+            success: Collaborative draft published successfully as a proposal.
+          withdraw:
+            error: There was a problem closing the collaborative draft.
+            success: Collaborative draft withdrawn successfully.
+        create:
+          error: There was a problem creating this collaborative drafts
+          success: Collaborative draft successfully created.
+        show:
+          back: Back
+          edit: Edit collaborative draftss
+          info-message: This is a <strong>collaborative draft</strong> for a proposal. This means that you can help their authors to shape the proposal using the comment section below or improve it directly by requesting access to edit it. Once the authors grant you access, you'll be able to make changes to this draft.
+          publish_info: Publish this version of the draft or
+          requested_access: Access requested
+        update:
+          error: There was a problem saving the collaborative draft.
+          success: Collaborative draft successfully updated.
+        wizard_aside:
+          back_from_collaborative_draft: Back to collaborative drafts
+          info: You are creating a <strong>collaborative draft</strong>.
+      create:
+        error: There was a problem saving the proposal.
+        success: Proposal successfully created. Saved as a Draft.
+      destroy_draft:
+        error: There was a problem deleting the collaborative draft.
+        success: Proposal draft was successfully deleted.
+      models:
+        collaborative_draft:
+          fields:
+            authors: Authors
+            comments: Comments
+            contributions: Contributions
+      proposals:
+        compare:
+          no_similars_found: Well done! No similar proposals found
+      publish:
+        error: There was a problem publishing the proposal.
+        success: Proposal successfully published.
+      update:
+        error: There was a problem saving the proposal.
+        success: Proposal successfully updated.
+      update_draft:
+        error: There was a problem saving the collaborative draft.
+        success: Proposal draft successfully updated.
+      withdraw:
+        errors:
+          has_supports: This proposal can not be withdrawn because it already has supports.
+    scopes:
+      global: Global
+      picker:
+        cancel: Cancel
+        change: Change
+        choose: Choose
+        currently_selected: Currently selected
+    system:
+      organizations:
+        omniauth_settings:
+          france_connect:
+            client_id: Client ID
+            client_secret: Client secret
+            provider: FranceConnect
+            provider_name: FranceConnect
+            scope: scope
+            site_url: Site URL
+          france_connect_profile:
+            button_path: Button path
+            client_id: Client ID
+            client_secret: Client secret
+            provider_name: Provider name
+            site: Site URL
+          france_connect_uid:
+            button_path: Button path
+            client_id: Client ID
+            client_secret: Client secret
+            provider_name: Provider name
+            site: Site URL
+          publik:
+            client_id: Client ID
+            client_secret: Client secret
+            site_url: Site URL
+    verifications:
+      authorizations:
+        create:
+          error: Error
+          success: Success
+        first_login:
+          actions:
+            osp_authorization_handler: Verify with the identity verification form
+            osp_authorization_workflow: Verify with the identity verification form
+  faker:
+    address:
+      country_code:
+      - EN
+      - EN0
+      - EN1
+      - EN2
+      - EN3
+      - EN4
+      - EN5
+      - EN6
+      - EN7
+      - EN8
+      - EN9
+  layouts:
+    decidim:
+      footer:
+        download_open_data: Open data
+        made_with_open_source: Website made by <a target="_blank" href="https://opensourcepolitics.eu/en/">Open Source Politics</a> with the <a target="_blank" href="https://github.com/decidim/decidim">decidim free software</a>.
+      header:
+        close_menu: Close menu
+        navigation: Navigation
+        sign_in: Sign in
+        sign_up: Sign up
+      user_menu:
+        account: Account
+        conversations: Conversations
+        notifications: Notifications
